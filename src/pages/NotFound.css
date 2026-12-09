@@ -1,0 +1,22 @@
+.not-found {
+  margin: 80px auto;
+  padding: 0 16px;
+  text-align: center;
+}
+
+.not-found h1 {
+  color: var(--color-primary);
+  font-size: 4rem;
+  font-weight: 800;
+}
+
+.not-found p {
+  margin: 4px 0 20px;
+  color: var(--color-muted);
+  font-size: 1.1rem;
+}
+
+.not-found a {
+  color: var(--color-primary);
+  font-weight: 600;
+}

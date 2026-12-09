@@ -1,0 +1,134 @@
+.student-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 28px;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-surface);
+}
+
+.student-form-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.student-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.student-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.student-form-field label {
+  color: var(--color-muted);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.student-form-field input,
+.student-form-field select {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font: inherit;
+}
+
+.student-form-field input:focus,
+.student-form-field select:focus {
+  border-color: var(--color-primary);
+  outline: 3px solid var(--color-primary-soft);
+}
+
+.student-form-field input[type="file"] {
+  height: auto;
+  padding: 8px 10px;
+}
+
+.student-form-field .has-error {
+  border-color: var(--color-danger);
+}
+
+.student-form-field .has-error:focus {
+  border-color: var(--color-danger);
+  outline-color: var(--color-danger-soft);
+}
+
+.error-msg {
+  color: var(--color-danger);
+  font-size: 0.82rem;
+}
+
+.student-form-preview {
+  display: flex;
+  align-items: flex-end;
+}
+
+.student-form-preview img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--color-border);
+}
+
+.student-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.student-form-cancel,
+.student-form-submit {
+  height: 42px;
+  padding: 0 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms ease;
+}
+
+.student-form-cancel {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+.student-form-cancel:hover {
+  background: var(--color-surface-soft);
+}
+
+.student-form-submit {
+  border: 0;
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.student-form-submit:hover {
+  background: var(--color-primary-dark);
+}
+
+@media (max-width: 600px) {
+  .student-form {
+    padding: 18px;
+  }
+
+  .student-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .student-form-cancel,
+  .student-form-submit {
+    width: 100%;
+  }
+}

@@ -1,0 +1,39 @@
+.contact {
+  width: min(640px, 100%);
+  margin: 56px auto;
+  padding: 36px 40px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.contact h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.contact > p {
+  margin: 6px 0 20px;
+  color: var(--color-muted);
+}
+
+.contact-infos {
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+  line-height: 2;
+}
+
+.contact-infos span {
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+.contact-infos a,
+.contact-site {
+  color: var(--color-primary);
+}
+
+.contact-site {
+  font-weight: 600;
+}

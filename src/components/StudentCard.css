@@ -1,0 +1,121 @@
+.fiche {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-surface);
+}
+
+.fiche-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fiche-avatar {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--color-surface-soft);
+}
+
+.fiche h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.fiche h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.fiche h3 a:hover {
+  color: var(--color-primary);
+}
+
+.fiche-filiere {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.fiche-infos {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.fiche-infos span {
+  color: var(--color-muted);
+}
+
+.fiche-toggle {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fiche-toggle:hover {
+  text-decoration: underline;
+}
+
+.fiche-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.btn-contact,
+.btn-edit,
+.btn-delete {
+  padding: 8px 6px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-contact {
+  grid-column: 1 / -1;
+  border: 1px solid var(--color-primary);
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.btn-contact:hover {
+  background: var(--color-primary-dark);
+}
+
+.btn-edit {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+.btn-edit:hover {
+  background: var(--color-surface-soft);
+}
+
+.btn-delete {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-danger);
+}
+
+.btn-delete:hover {
+  border-color: var(--color-danger);
+}
